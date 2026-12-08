@@ -67,3 +67,9 @@ satark-app/
     ├── manifest.json   # PWA standalone app config
     └── logo.png        # Project emblem
 ```
+
+## Team — Segfault Sena
+- **Bibek Roy** — [@Bibek22cse](https://github.com/Bibek22cse)
+- **Ganesh Mandal** — [@codewithmandal](https://github.com/codewithmandal)
+- **Roumen Chowdhury** [@Roumen2005](https://github.com/Roumen2005)
+- **Barnita Pramanik**
