@@ -71,5 +71,5 @@ satark-app/
 ## Team — Segfault Sena
 - **Bibek Roy** — [@Bibek22cse](https://github.com/Bibek22cse)
 - **Ganesh Mandal** — [@codewithmandal](https://github.com/codewithmandal)
-- **Roumen Chowdhury** [@Roumen2005](https://github.com/Roumen2005)
-- **Barnita Pramanik**
+- **Roumen Chowdhury** — [@Roumen2005](https://github.com/Roumen2005)
+- **Barnita Pramanik** — [Barnita28mca](https://github.com/Barnita28mca)
